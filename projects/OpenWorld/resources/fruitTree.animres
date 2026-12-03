@@ -5,7 +5,7 @@
             "frameHeight": 128.0,
             "frameWidth": 128.0,
             "imageFrames": [
-                "assets\\textures\\fruitTree.svg"
+                "OpenWorld/assets/textures/fruitTree.svg"
             ],
             "isPlaying": false,
             "loop": true,

@@ -33,10 +33,13 @@ public:
 
     void onStart() override;
     void onUpdate(float dt) override;
+    void onEvent(const SDL_Event& e) override;
     void onDraw() override;
     void onEnd() override;
 
     void showAttackResultText(const std::string& text);
+    void onCardActivated(int card);
+    
 
 private:
     float elapsed = 0.0f;
@@ -70,6 +73,8 @@ private:
     void spawnBottomBarText(float screenW, float screenH, const std::string& text, float duration = 2.0f, SDL_Color textColor = {255,255,255,255}, SDL_Color barColor = {0,0,0,160});
 
 
+    Tools::CutsceneTrack playerAttackTracks;
+    int playerAttackTracksFinished = 0;
     // Cached from ctx->battleEncounter.biomeTexture in onStart(), since that
     // struct is cleared (battleEncounter.valid = false) right after being
     // read so a later, unrelated scene load doesn't pick up stale data.

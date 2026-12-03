@@ -5,16 +5,16 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen3.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen4.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen5.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen6.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen7.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen8.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen9.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemen10.svg"
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen2.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen3.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen4.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen5.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen6.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen7.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen8.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen9.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemen10.svg"
             ],
             "isPlaying": true,
             "loop": true,
@@ -25,10 +25,10 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut1.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut3.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut4.svg"
+                "OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut1.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut2.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut3.svg",
+                "OpenWorld/assets/textures/BluePulse_MathHorsemenFadeOut4.svg"
             ],
             "isPlaying": false,
             "loop": false,

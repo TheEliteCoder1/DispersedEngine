@@ -5,9 +5,9 @@
             "frameHeight": 256.0,
             "frameWidth": 256.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenSleep1.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenSleep2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenSleep3.svg"
+                "OpenWorld/assets/textures/HorsemathmenSleep1.svg",
+                "OpenWorld/assets/textures/HorsemathmenSleep2.svg",
+                "OpenWorld/assets/textures/HorsemathmenSleep3.svg"
             ],
             "isPlaying": true,
             "loop": true,
@@ -18,9 +18,9 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenIdle1.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenIdle2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenIdle3.svg"
+                "OpenWorld/assets/textures/HorsemathmenIdle1.svg",
+                "OpenWorld/assets/textures/HorsemathmenIdle2.svg",
+                "OpenWorld/assets/textures/HorsemathmenIdle3.svg"
             ],
             "isPlaying": false,
             "loop": false,
@@ -31,9 +31,9 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenActive1.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenActive2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenActive3.svg"
+                "OpenWorld/assets/textures/HorsemathmenActive1.svg",
+                "OpenWorld/assets/textures/HorsemathmenActive2.svg",
+                "OpenWorld/assets/textures/HorsemathmenActive3.svg"
             ],
             "isPlaying": false,
             "loop": false,
@@ -44,12 +44,12 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack1.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack2.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack3.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack4.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack5.svg",
-                "C:/Users/daeli/Documents/DispersedEngine/projects/OpenWorld/assets/textures/HorsemathmenAttack6.svg"
+                "OpenWorld/assets/textures/HorsemathmenAttack1.svg",
+                "OpenWorld/assets/textures/HorsemathmenAttack2.svg",
+                "OpenWorld/assets/textures/HorsemathmenAttack3.svg",
+                "OpenWorld/assets/textures/HorsemathmenAttack4.svg",
+                "OpenWorld/assets/textures/HorsemathmenAttack5.svg",
+                "OpenWorld/assets/textures/HorsemathmenAttack6.svg"
             ],
             "isPlaying": false,
             "loop": false,

@@ -5,10 +5,10 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-idle-1.svg",
-                "assets\\textures\\player-idle-2.svg",
-                "assets\\textures\\player-idle-3.svg",
-                "assets\\textures\\player-idle-4.svg"
+                "OpenWorld/assets/textures/player-idle-1.svg",
+                "OpenWorld/assets/textures/player-idle-2.svg",
+                "OpenWorld/assets/textures/player-idle-3.svg",
+                "OpenWorld/assets/textures/player-idle-4.svg"
             ],
             "isPlaying": true,
             "loop": true,
@@ -19,9 +19,9 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-walk-down-1.svg",
-                "assets\\textures\\player-walk-down-2.svg",
-                "assets\\textures\\player-walk-down-3.svg"
+                "OpenWorld/assets/textures/player-walk-down-1.svg",
+                "OpenWorld/assets/textures/player-walk-down-2.svg",
+                "OpenWorld/assets/textures/player-walk-down-3.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -32,9 +32,9 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-walk-down-1-flip.svg",
-                "assets\\textures\\player-walk-down-2-flip.svg",
-                "assets\\textures\\player-walk-down-3-flip.svg"
+                "OpenWorld/assets/textures/player-walk-down-1-flip.svg",
+                "OpenWorld/assets/textures/player-walk-down-2-flip.svg",
+                "OpenWorld/assets/textures/player-walk-down-3-flip.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -45,9 +45,9 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-walk-up-1.svg",
-                "assets\\textures\\player-walk-up-2.svg",
-                "assets\\textures\\player-walk-up-3.svg"
+                "OpenWorld/assets/textures/player-walk-up-1.svg",
+                "OpenWorld/assets/textures/player-walk-up-2.svg",
+                "OpenWorld/assets/textures/player-walk-up-3.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -58,10 +58,10 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-dying-1.svg",
-                "assets\\textures\\player-dying-2.svg",
-                "assets\\textures\\player-dying-3.svg",
-                "assets\\textures\\player-dying-4.svg"
+                "OpenWorld/assets/textures/player-dying-1.svg",
+                "OpenWorld/assets/textures/player-dying-2.svg",
+                "OpenWorld/assets/textures/player-dying-3.svg",
+                "OpenWorld/assets/textures/player-dying-4.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -72,14 +72,14 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-drink-1.svg",
-                "assets\\textures\\player-drink-2.svg",
-                "assets\\textures\\player-drink-3.svg",
-                "assets\\textures\\player-drink-4.svg",
-                "assets\\textures\\player-drink-5.svg",
-                "assets\\textures\\player-drink-6.svg",
-                "assets\\textures\\player-drink-7.svg",
-                "assets\\textures\\player-drink-8.svg"
+                "OpenWorld/assets/textures/player-drink-1.svg",
+                "OpenWorld/assets/textures/player-drink-2.svg",
+                "OpenWorld/assets/textures/player-drink-3.svg",
+                "OpenWorld/assets/textures/player-drink-4.svg",
+                "OpenWorld/assets/textures/player-drink-5.svg",
+                "OpenWorld/assets/textures/player-drink-6.svg",
+                "OpenWorld/assets/textures/player-drink-7.svg",
+                "OpenWorld/assets/textures/player-drink-8.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -90,13 +90,13 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-eat-1.svg",
-                "assets\\textures\\player-eat-1pt5.svg",
-                "assets\\textures\\player-eat-2.svg",
-                "assets\\textures\\player-eat-3.svg",
-                "assets\\textures\\player-eat-4.svg",
-                "assets\\textures\\player-eat-5.svg",
-                "assets\\textures\\player-eat-6.svg"
+                "OpenWorld/assets/textures/player-eat-1.svg",
+                "OpenWorld/assets/textures/player-eat-1pt5.svg",
+                "OpenWorld/assets/textures/player-eat-2.svg",
+                "OpenWorld/assets/textures/player-eat-3.svg",
+                "OpenWorld/assets/textures/player-eat-4.svg",
+                "OpenWorld/assets/textures/player-eat-5.svg",
+                "OpenWorld/assets/textures/player-eat-6.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -107,14 +107,14 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-hurt-1.svg",
-                "assets\\textures\\player-hurt-2.svg",
-                "assets\\textures\\player-hurt-3.svg",
-                "assets\\textures\\player-hurt-4.svg",
-                "assets\\textures\\player-hurt-5.svg",
-                "assets\\textures\\player-hurt-6.svg",
-                "assets\\textures\\player-hurt-7.svg",
-                "assets\\textures\\player-hurt-8.svg"
+                "OpenWorld/assets/textures/player-hurt-1.svg",
+                "OpenWorld/assets/textures/player-hurt-2.svg",
+                "OpenWorld/assets/textures/player-hurt-3.svg",
+                "OpenWorld/assets/textures/player-hurt-4.svg",
+                "OpenWorld/assets/textures/player-hurt-5.svg",
+                "OpenWorld/assets/textures/player-hurt-6.svg",
+                "OpenWorld/assets/textures/player-hurt-7.svg",
+                "OpenWorld/assets/textures/player-hurt-8.svg"
             ],
             "isPlaying": false,
             "loop": true,
@@ -125,15 +125,49 @@
             "frameHeight": 128.0,
             "frameWidth": 64.0,
             "imageFrames": [
-                "assets\\textures\\player-battle-1.svg",
-                "assets\\textures\\player-battle-2.svg",
-                "assets\\textures\\player-battle-3.svg",
-                "assets\\textures\\player-battle-4.svg"
+                "OpenWorld/assets/textures/player-battle-1.svg",
+                "OpenWorld/assets/textures/player-battle-2.svg",
+                "OpenWorld/assets/textures/player-battle-3.svg",
+                "OpenWorld/assets/textures/player-battle-4.svg"
             ],
             "isPlaying": false,
             "loop": true,
             "name": "battle_idle",
             "speed": 4.0
-        }
+        },
+        {
+            "frameHeight": 128.0,
+            "frameWidth": 64.0,
+            "imageFrames": [
+                "OpenWorld/assets/textures/player-attack-1.svg",
+                "OpenWorld/assets/textures/player-attack-2.svg",
+                "OpenWorld/assets/textures/player-attack-3.svg",
+                "OpenWorld/assets/textures/player-attack-4.svg",
+                "OpenWorld/assets/textures/player-attack-5.svg",
+                "OpenWorld/assets/textures/player-attack-6.svg",
+                "OpenWorld/assets/textures/player-attack-7.svg",
+                "OpenWorld/assets/textures/player-attack-9.svg"
+            ],
+            "isPlaying": false,
+            "loop": true,
+            "name": "attack-pt-1",
+            "speed": 12.0
+        },
+        {
+            "frameHeight": 128.0,
+            "frameWidth": 95.0,
+            "imageFrames": [
+                "OpenWorld/assets/textures/player-attack-10.svg",
+                "OpenWorld/assets/textures/player-attack-11.svg",
+                "OpenWorld/assets/textures/player-attack-12.svg",
+                "OpenWorld/assets/textures/player-attack-13.svg",
+                "OpenWorld/assets/textures/player-attack-14.svg",
+                "OpenWorld/assets/textures/player-attack-15.svg"
+            ],
+            "isPlaying": false,
+            "loop": true,
+            "name": "attack-pt-2",
+            "speed": 12.0
+        } 
     ]
 }

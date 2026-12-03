@@ -143,7 +143,6 @@ namespace Engine3D {
     inline void renderMeshWireFrame(SDL_Renderer* renderer, const Transform3D& transform, const Mesh3D& mesh, float viewportWidth, float viewportHeight) {
         if (!mesh.isLoaded || mesh.vertices.empty()) return;
         glm::mat4 model = transform.toMatrix();
-
         SDL_SetRenderDrawColor(renderer, 0, 200, 255, 255);
 
         auto projectPoint = [&](float x, float y, float z) -> SDL_FPoint {

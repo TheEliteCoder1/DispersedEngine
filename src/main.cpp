@@ -556,7 +556,7 @@ int main(int argc, char* argv[]) {
     }
     }
     g_resources.TextureManager.SetRenderer(renderer);
-    std::string GamepadCursorIconPath = getAssetsPath() + "icon.ico";
+    std::string GamepadCursorIconPath = getAssetsPath() + "GamepadCursor.svg";
     g_resources.TextureManager.Load("GamePadCursorIcon", GamepadCursorIconPath);
     Engine3D::Examples::TriangleResources triangleExample;
     SDL_GPUShader* objVertexShader = nullptr;
@@ -590,7 +590,7 @@ int main(int argc, char* argv[]) {
     TTF_TextEngine* textEngine = TTF_CreateRendererTextEngine(renderer);
     g_resources.FontManager.Load("regularFont", getAssetsPath() + "fredoka.ttf", 20);
     g_resources.FontManager.Load("largeFont", getAssetsPath() + "fira.ttf", 23);
-    Gui::TextEditor textEditor(renderer, textEngine, g_resources.FontManager.Get("largeFont"), {0, 0, 100, 100});
+    Gui::TextEditor textEditor(renderer, textEngine, g_resources.FontManager.Get("largeFont"), {0, 0, windowWidth, windowHeight});
     textEditor.setVisible(false);
     std::filesystem::path projectsAbsPath = std::filesystem::absolute(getProjectsPath());
     Gui::FileExplorer fileExplorer(renderer, textEngine, g_resources.FontManager.Get("regularFont"), window, projectsAbsPath.string(), "*.json");
@@ -712,8 +712,12 @@ int main(int argc, char* argv[]) {
     });
     auto inspectorToggleBtn = makeButton("Inspector", [](){ inspectorVisible = !inspectorVisible; });
     auto canvasBtn = makeButton("Editor", [&textEditor, window](){
-    showCanvas = !showCanvas;
-    if (showCanvas) { textEditor.setVisible(false); SDL_StopTextInput(window); }
+        showCanvas = !showCanvas;
+        if (showCanvas) { 
+            textEditor.setVisible(false); SDL_StopTextInput(window); 
+        } else {
+            textEditor.setVisible(true); SDL_StartTextInput(window); 
+        }
     });
     auto worldOverlayBtn = makeButton("World Ref", [](){ g_showWorldOverlay = !g_showWorldOverlay; });
     auto transpileLsBtn = makeButton("Ls To C++", [&textEditor]() {
@@ -846,7 +850,7 @@ int main(int argc, char* argv[]) {
     toolbarContainer->handleEvent(e, window, 0.0f, 0.0f);
     bool consumedByCanvasTools = false;
     if (showCanvas) {
-    consumedByCanvasTools = canvasTools->handleEvent(e, window, 0.0f, 0.0f);
+        consumedByCanvasTools = canvasTools->handleEvent(e, window, 0.0f, 0.0f);
     }
     if (fileExplorer.isOpen()) {
     auto action = fileExplorer.handleEvent(e);
@@ -1403,6 +1407,8 @@ int main(int argc, char* argv[]) {
     float containerWidth = 140;
     canvasTools->setRect({ toolsX - containerWidth, toolsY, containerWidth, 40 });
     canvasTools->render(0.0f, 0.0f);
+    } else {
+    textEditor.render(0.0f, 0.0f);
     }
     if (inspectorVisible) {
     if (selectedGuiElem) { inspector.syncFromTarget(); inspector.render((float)winH); }

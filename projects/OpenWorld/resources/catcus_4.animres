@@ -5,101 +5,11 @@
             "frameHeight": 0.0,
             "frameWidth": 0.0,
             "imageFrames": [
-                "assets\\textures\\catcus.svg"
+                "OpenWorld/assets/textures/catcus.svg"
             ],
             "isPlaying": true,
             "loop": true,
             "name": "default",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip2",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip3",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip4",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip5",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip6",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip7",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip8",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip9",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip10",
-            "speed": 10.0
-        },
-        {
-            "frameHeight": 0.0,
-            "frameWidth": 0.0,
-            "imageFrames": [],
-            "isPlaying": true,
-            "loop": true,
-            "name": "clip11",
             "speed": 10.0
         }
     ]

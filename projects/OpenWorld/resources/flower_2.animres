@@ -5,10 +5,10 @@
             "frameHeight": 45.0,
             "frameWidth": 39.0,
             "imageFrames": [
-                "assets\\textures\\flower-sway-1.svg",
-                "assets\\textures\\flower-sway-2.svg",
-                "assets\\textures\\flower-sway-3.svg",
-                "assets\\textures\\flower-sway-4.svg"
+                "OpenWorld/assets/textures/flower-sway-1.svg",
+                "OpenWorld/assets/textures/flower-sway-2.svg",
+                "OpenWorld/assets/textures/flower-sway-3.svg",
+                "OpenWorld/assets/textures/flower-sway-4.svg"
             ],
             "isPlaying": true,
             "loop": true,

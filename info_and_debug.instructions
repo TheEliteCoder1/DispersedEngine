@@ -7,3 +7,4 @@
 // -This dosen't lead to bloat or extra allocations - it's just a well known commonly used CPU based pattern.
 // use inline to avoid duplicate definition linker erorrs for methods and functions
 // -If a header has methods or functions with optional parameters you dont respecify in the implementation/cpp file.
+// use -O3 -fwasm-exceptions for optimized web exports if C++ exceptions cause slowdown

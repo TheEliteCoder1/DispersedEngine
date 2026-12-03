@@ -5,7 +5,7 @@
             "frameHeight": 90.0,
             "frameWidth": 95.0,
             "imageFrames": [
-                "assets\\textures\\iceCrystal.svg"
+                "OpenWorld/assets/textures/iceCrystal.svg"
             ],
             "isPlaying": false,
             "loop": true,

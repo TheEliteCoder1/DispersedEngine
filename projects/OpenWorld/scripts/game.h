@@ -263,9 +263,9 @@ public:
  };
 
     // your default speed is 300.0f, and slow peed is 150.0f
-    float normalSpeed = 2000.0f;
-    float moveSpeed = 2000.0f;
-    float slowSpeed = 2000.0f;
+    float normalSpeed = 450.0f;
+    float moveSpeed = 450.0f;
+    float slowSpeed = 250.0f;
 
 
 

@@ -201,6 +201,31 @@ namespace Engine {
         SDL_GetWindowSize(window, &w, &h);
         return ComputeAutoScaleFromSize(w, h);
     }
+
+    // ── Per-frame AutoScale cache ───────────────────────────────────────
+    // ComputeAutoScale() has to walk SDL_GetRenderWindow →
+    // SDL_GetWindowSize, both of which cross the JS↔WASM boundary on
+    // Emscripten. Calling it once per entity per render function was
+    // fine on desktop but accounted for thousands of bridge crossings
+    // per frame on web. Refresh it once per frame instead:
+    //
+    //     Engine::RefreshFrameAutoScale(renderer);   // once, top of frame
+    //     float s = Engine::FrameAutoScale(renderer); // cheap, cached
+    //
+    // FrameAutoScale() falls back to a live compute if nobody's primed
+    // the cache yet, so the editor (which never calls the refresh) behaves
+    // exactly as before.
+    inline float gFrameAutoScale      = 1.0f;
+    inline bool  gFrameAutoScaleValid = false;
+
+    inline void RefreshFrameAutoScale(SDL_Renderer* renderer) {
+        gFrameAutoScale      = ComputeAutoScale(renderer);
+        gFrameAutoScaleValid = true;
+    }
+
+    inline float FrameAutoScale(SDL_Renderer* renderer) {
+        return gFrameAutoScaleValid ? gFrameAutoScale : ComputeAutoScale(renderer);
+    }
 }
 
 
@@ -232,17 +257,41 @@ inline std::string resolveComponentResourcePath(const std::string& projectsRoot,
     if (!path.empty() && path[0] == '/') {
         return path;
     }
-#endif
 
     std::filesystem::path p(path);
-    if (p.is_absolute()) {
-        return path;
-    }
+    if (p.is_absolute()) return path;
     return (std::filesystem::path(projectsRoot) / p).lexically_normal().generic_string();
+
+#else
+    // Desktop: accept BOTH "assets/x.svg" and "OpenWorld/assets/x.svg".
+    std::replace(path.begin(), path.end(), '\\', '/');
+
+    std::filesystem::path p(path);
+    if (p.is_absolute()) return path;
+
+    std::filesystem::path root(projectsRoot);
+    const std::filesystem::path direct = (root / p).lexically_normal();
+
+    std::error_code ec;
+    if (!projectsRoot.empty() && !std::filesystem::exists(direct, ec)) {
+        // Project folder name = last component of the root (tolerate a trailing slash).
+        std::string projectName = root.filename().string();
+        if (projectName.empty()) projectName = root.parent_path().filename().string();
+
+        const std::string prefix = projectName + "/";
+        if (!projectName.empty() && path.compare(0, prefix.size(), prefix) == 0) {
+            const auto stripped =
+                (root / path.substr(prefix.size())).lexically_normal();
+            if (std::filesystem::exists(stripped, ec))
+                return stripped.generic_string();
+        }
+    }
+    return direct.generic_string();
+#endif
 }
 
 using Entity = uint32_t;
-inline const size_t MAX_ENTITIES = 1000000;
+inline const size_t MAX_ENTITIES = 16384;
 inline Entity lastSelectedEntity = (Entity)-1;
 
 enum EditMode {
@@ -11279,6 +11328,47 @@ inline void ProjectScript_MIXER_Clear()
     g_resources.AudioManager.Clear();
 }
 
+
+inline bool ProjectScript_Assign_AnimRes(ECSWorld& world, Entity e,
+                                               const std::string& relPath,
+                                               const std::string& projectRoot = "")
+{
+    namespace fs = std::filesystem;
+
+    if (e >= world.entity_count) {
+        SDL_Log("[ProjectScript_Assign_AnimRes] invalid entity %u for '%s'",
+                (unsigned)e, relPath.c_str());
+        return false;
+    }
+
+    // Candidate roots, most specific first, de-duplicated.
+    std::vector<std::string> roots;
+    if (!projectRoot.empty()) roots.push_back(projectRoot);
+    const std::string scriptsRoot = getProjectsRootForScripts().string();
+    if (std::find(roots.begin(), roots.end(), scriptsRoot) == roots.end())
+        roots.push_back(scriptsRoot);
+
+    for (const auto& root : roots) {
+        std::error_code ec;
+        const std::string full = (fs::path(root) / relPath).lexically_normal().generic_string();
+        if (!fs::exists(full, ec)) continue;
+
+        try {
+            // Passing the same root lets the clip's frame paths
+            // ("assets/textures/...") resolve against it too.
+            world.assign_animation_resource(e, full, root);
+            return true;
+        } catch (const std::exception& ex) {
+            SDL_Log("[ProjectScript_Assign_AnimRes] load failed for '%s': %s",
+                    full.c_str(), ex.what());
+            return false;
+        }
+    }
+
+    SDL_Log("[ProjectScript_Assign_AnimRes] '%s' not found (tried %zu root(s))",
+            relPath.c_str(), roots.size());
+    return false;
+}
 
 inline Entity findEntityByName(Scene* scene, const std::string& name) {
     if (!scene) return (Entity)-1;

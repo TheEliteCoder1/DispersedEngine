@@ -48,6 +48,9 @@ ipch/
 Thumbs.db
 desktop.ini
 
+# Ignore every project except the open world project, and example project
+projects/OpenWorld
+
 # ── ──────────────────────────────────────────────────────────────────────
 # KEEP (do NOT ignore):
 #   vcpkg_installed/   — pre-built vcpkg packages; committed so CI/teammates
@@ -56,7 +59,6 @@ desktop.ini
 #                        manifest mode and add vcpkg_installed/ here instead.
 #   emsdk/             — Emscripten SDK; kept so web builds work offline.
 #   src/               — engine source
-#   projects/          — all game projects
 #   *.bat              — build helper scripts (build.bat, fast_build.bat)
 #   CMakeLists.txt     — all cmake files (root + subdirs)
 #   vcpkg.json         — vcpkg manifest
